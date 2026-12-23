@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-flour: #fcfaf5;
+  --color-parchment: #f4ece0;
+  --color-oat: #ebe0ce;
+  --color-espresso: #2c2019;
+  --color-cocoa: #413026;
+  --color-ink-soft: #5f4e42;
+  --color-crust: #b37630;
+  --color-wheat: #d6a25c;
+  --color-sage: #697f57;
+  --color-sage-soft: #eef2ea;
+  --color-hairline: #dfd3c0;
+
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-flour);
+  color: var(--color-espresso);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-flour);
+  color: var(--color-espresso);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Subtle warm paper grain on parchment sections */
+.bg-parchment-grain {
+  background-color: var(--color-parchment);
+  background-image: radial-gradient(
+    rgba(44, 32, 25, 0.03) 1px,
+    transparent 0
+  );
+  background-size: 20px 20px;
+}
+
+/* Refined selection colors */
+::selection {
+  background-color: var(--color-wheat);
+  color: var(--color-espresso);
+}
