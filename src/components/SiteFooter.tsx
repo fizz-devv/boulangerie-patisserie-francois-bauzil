@@ -14,7 +14,7 @@ export function SiteFooter() {
             <div className="flex items-center gap-3">
               <BrandMark className="h-9 w-9 text-[var(--color-wheat)]" />
               <div className="leading-tight">
-                <p className="font-[var(--font-display)] text-xl font-medium tracking-tight text-[var(--color-flour)]">
+                <p className="font-display text-xl font-medium tracking-tight text-[var(--color-flour)]">
                   {BAKERY.shortName}
                 </p>
                 <p className="text-[10px] uppercase tracking-[0.22em] text-[var(--color-oat)]/80">

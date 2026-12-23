@@ -17,7 +17,7 @@ export default function SucreSalePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-crust)]">
             Vitrine & pause gourmande
           </p>
-          <h1 className="mt-3 max-w-2xl font-[var(--font-display)] text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
+          <h1 className="mt-3 max-w-2xl font-display text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
             Viennoiseries maison, pâtisseries & snacking
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -34,13 +34,13 @@ export default function SucreSalePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--color-sage)]">
               Le matin
             </p>
-            <h2 className="mt-2 font-[var(--font-display)] text-3xl font-medium text-[var(--color-espresso)]">
+            <h2 className="mt-2 font-display text-3xl font-medium text-[var(--color-espresso)]">
               Viennoiseries maison
             </h2>
             <div className="mt-6 divide-y divide-[var(--color-hairline)] border-y border-[var(--color-hairline)]">
               {VIENNOISERIES.map((item) => (
                 <div key={item.name} className="py-4">
-                  <h3 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+                  <h3 className="font-display text-xl font-medium text-[var(--color-espresso)]">
                     {item.name}
                   </h3>
                   <p className="mt-1 text-sm text-[var(--color-ink-soft)]">
@@ -76,7 +76,7 @@ export default function SucreSalePage() {
       >
         <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
           <div className="grid items-center gap-10 md:grid-cols-12 md:gap-12">
-            <div className="order-2 grid grid-cols-2 gap-4 md:order-1 md:col-span-6">
+            <div className="order-2 grid grid-cols-2 items-start gap-4 md:order-1 md:col-span-6">
               <div className="overflow-hidden rounded-3xl border border-[var(--color-hairline)] bg-white">
                 <img
                   src="/images/tarte-citron-meringuee.jpg"
@@ -97,13 +97,13 @@ export default function SucreSalePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--color-crust)]">
                 L’après-midi & les fêtes
               </p>
-              <h2 className="mt-2 font-[var(--font-display)] text-3xl font-medium text-[var(--color-espresso)]">
+              <h2 className="mt-2 font-display text-3xl font-medium text-[var(--color-espresso)]">
                 Pâtisseries & gâteaux
               </h2>
               <div className="mt-6 divide-y divide-[var(--color-hairline)] border-y border-[var(--color-hairline)]">
                 {PATISSERIES.map((item) => (
                   <div key={item.name} className="py-4">
-                    <h3 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+                    <h3 className="font-display text-xl font-medium text-[var(--color-espresso)]">
                       {item.name}
                     </h3>
                     <p className="mt-1 text-sm text-[var(--color-ink-soft)]">
@@ -135,7 +135,7 @@ export default function SucreSalePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--color-sage)]">
               À midi
             </p>
-            <h2 className="mt-2 font-[var(--font-display)] text-3xl font-medium text-[var(--color-espresso)]">
+            <h2 className="mt-2 font-display text-3xl font-medium text-[var(--color-espresso)]">
               La pause salée
             </h2>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-[var(--color-ink-soft)]">
@@ -145,7 +145,7 @@ export default function SucreSalePage() {
             <div className="mt-6 divide-y divide-[var(--color-hairline)] border-y border-[var(--color-hairline)]">
               {SNACKING.map((item) => (
                 <div key={item.name} className="py-4">
-                  <h3 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+                  <h3 className="font-display text-xl font-medium text-[var(--color-espresso)]">
                     {item.name}
                   </h3>
                   <p className="mt-1 text-sm text-[var(--color-ink-soft)]">

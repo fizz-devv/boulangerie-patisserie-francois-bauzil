@@ -23,7 +23,7 @@ export default function PainsPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-sage)]">
               Le fournil
             </p>
-            <h1 className="mt-3 font-[var(--font-display)] text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
+            <h1 className="mt-3 font-display text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
               Nos pains de tous les jours et spécialités
             </h1>
             <p className="mt-4 max-w-md text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -47,7 +47,7 @@ export default function PainsPage() {
         <div className="grid gap-14 lg:grid-cols-12">
           {/* Classiques du fournil */}
           <div className="lg:col-span-6">
-            <h2 className="font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
+            <h2 className="font-display text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
               Les grands classiques
             </h2>
             <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
@@ -57,7 +57,7 @@ export default function PainsPage() {
               {classiques.map((bread) => (
                 <div key={bread.name} className="py-5">
                   <div className="flex items-baseline justify-between gap-4">
-                    <h3 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+                    <h3 className="font-display text-xl font-medium text-[var(--color-espresso)]">
                       {bread.name}
                     </h3>
                     {bread.weight && (
@@ -76,7 +76,7 @@ export default function PainsPage() {
 
           {/* Pains de caractère */}
           <div className="lg:col-span-6">
-            <h2 className="font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
+            <h2 className="font-display text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
               Pains spéciaux & rustiques
             </h2>
             <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
@@ -85,7 +85,7 @@ export default function PainsPage() {
             <div className="mt-7 divide-y divide-[var(--color-hairline)] border-y border-[var(--color-hairline)]">
               {specialites.map((bread) => (
                 <div key={bread.name} className="py-5">
-                  <h3 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+                  <h3 className="font-display text-xl font-medium text-[var(--color-espresso)]">
                     {bread.name}
                   </h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-[var(--color-ink-soft)]">

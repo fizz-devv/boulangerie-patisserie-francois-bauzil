@@ -47,7 +47,7 @@ export default function HomePage() {
               <span className="h-[1.5px] w-6 bg-[var(--color-sage)]" aria-hidden="true" />
               Mirepoix · Ariège
             </p>
-            <h1 className="mt-5 font-[var(--font-display)] text-4xl font-medium leading-[1.08] tracking-tight text-[var(--color-espresso)] sm:text-5xl lg:text-[3.35rem]">
+            <h1 className="mt-5 font-display text-4xl font-medium leading-[1.08] tracking-tight text-[var(--color-espresso)] sm:text-5xl lg:text-[3.35rem]">
               Le goût du vrai pain, chaque matin au Cours du Jeu du Mail.
             </h1>
             <p className="mt-5 max-w-md text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -113,7 +113,7 @@ export default function HomePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-crust)]">
               Au quotidien
             </p>
-            <h2 className="mt-2 font-[var(--font-display)] text-3xl font-medium tracking-tight text-[var(--color-espresso)] sm:text-4xl">
+            <h2 className="mt-2 font-display text-3xl font-medium tracking-tight text-[var(--color-espresso)] sm:text-4xl">
               Du fournil à la vitrine
             </h2>
           </div>
@@ -144,7 +144,7 @@ export default function HomePage() {
                 <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--color-sage)]">
                   {pillar.label}
                 </span>
-                <h3 className="mt-2 font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)]">
+                <h3 className="mt-2 font-display text-2xl font-medium text-[var(--color-espresso)]">
                   {pillar.title}
                 </h3>
                 <p className="mt-2.5 flex-1 text-sm leading-relaxed text-[var(--color-ink-soft)]">
@@ -180,7 +180,7 @@ export default function HomePage() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-sage)]">
                 L’artisan
               </p>
-              <h2 className="mt-3 font-[var(--font-display)] text-3xl font-medium leading-tight tracking-tight text-[var(--color-espresso)] sm:text-4xl">
+              <h2 className="mt-3 font-display text-3xl font-medium leading-tight tracking-tight text-[var(--color-espresso)] sm:text-4xl">
                 François Bauzil, une passion ariégeoise
               </h2>
               <p className="mt-5 text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -229,7 +229,7 @@ export default function HomePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-wheat)]">
               Passer en boutique
             </p>
-            <h2 className="mt-2 font-[var(--font-display)] text-2xl font-medium sm:text-3xl">
+            <h2 className="mt-2 font-display text-2xl font-medium sm:text-3xl">
               {BAKERY.fullAddress}
             </h2>
             <p className="mt-2 text-sm text-[var(--color-oat)]/85">

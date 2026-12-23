@@ -28,7 +28,7 @@ export function SiteHeader() {
         >
           <BrandMark className="h-9 w-9 text-[var(--color-crust)] transition-transform duration-300 group-hover:scale-105" />
           <div className="leading-tight">
-            <span className="block font-[var(--font-display)] text-lg font-medium tracking-tight text-[var(--color-espresso)] sm:text-xl">
+            <span className="block font-display text-lg font-medium tracking-tight text-[var(--color-espresso)] sm:text-xl">
               {BAKERY.shortName}
             </span>
             <span className="block text-[10px] font-medium uppercase tracking-[0.22em] text-[var(--color-ink-soft)]">

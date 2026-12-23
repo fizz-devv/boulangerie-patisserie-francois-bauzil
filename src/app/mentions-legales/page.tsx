@@ -14,13 +14,13 @@ export default function MentionsLegalesPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-crust)]">
         Informations
       </p>
-      <h1 className="mt-2 font-[var(--font-display)] text-4xl font-medium tracking-tight text-[var(--color-espresso)]">
+      <h1 className="mt-2 font-display text-4xl font-medium tracking-tight text-[var(--color-espresso)]">
         Mentions légales
       </h1>
 
       <div className="mt-10 divide-y divide-[var(--color-hairline)] border-y border-[var(--color-hairline)] text-sm leading-relaxed text-[var(--color-ink-soft)]">
         <div className="py-6">
-          <h2 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+          <h2 className="font-display text-xl font-medium text-[var(--color-espresso)]">
             Éditeur
           </h2>
           <p className="mt-2">
@@ -45,7 +45,7 @@ export default function MentionsLegalesPage() {
         </div>
 
         <div className="py-6">
-          <h2 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+          <h2 className="font-display text-xl font-medium text-[var(--color-espresso)]">
             Immatriculation
           </h2>
           <p className="mt-2">
@@ -62,7 +62,7 @@ export default function MentionsLegalesPage() {
         </div>
 
         <div className="py-6">
-          <h2 className="font-[var(--font-display)] text-xl font-medium text-[var(--color-espresso)]">
+          <h2 className="font-display text-xl font-medium text-[var(--color-espresso)]">
             Hébergement & données personnelles
           </h2>
           <p className="mt-2">

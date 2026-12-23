@@ -20,7 +20,7 @@ export default function BoutiquePage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-sage)]">
               Notre maison
             </p>
-            <h1 className="mt-3 font-[var(--font-display)] text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
+            <h1 className="mt-3 font-display text-4xl font-medium leading-[1.1] tracking-tight text-[var(--color-espresso)] sm:text-5xl">
               La boutique au cœur de Mirepoix
             </h1>
             <div className="mt-5 space-y-3 text-base leading-relaxed text-[var(--color-ink-soft)]">
@@ -68,7 +68,7 @@ export default function BoutiquePage() {
           <div className="rounded-3xl border border-[var(--color-hairline)] bg-white p-7 sm:p-8 lg:col-span-5">
             <div className="flex items-center gap-2.5 text-[var(--color-crust)]">
               <Clock className="h-5 w-5" aria-hidden="true" />
-              <h2 className="font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)]">
+              <h2 className="font-display text-2xl font-medium text-[var(--color-espresso)]">
                 Horaires d’ouverture
               </h2>
             </div>
@@ -113,7 +113,7 @@ export default function BoutiquePage() {
           {/* Contact & Map */}
           <div className="flex flex-col gap-6 lg:col-span-7">
             <div className="rounded-3xl border border-[var(--color-hairline)] bg-[var(--color-parchment)] p-7 sm:p-8">
-              <h2 className="font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)]">
+              <h2 className="font-display text-2xl font-medium text-[var(--color-espresso)]">
                 Coordonnées & accès
               </h2>
               <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -185,7 +185,7 @@ export default function BoutiquePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-crust)]">
             Témoignages
           </p>
-          <h2 className="mt-2 font-[var(--font-display)] text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
+          <h2 className="mt-2 font-display text-2xl font-medium text-[var(--color-espresso)] sm:text-3xl">
             Ils passent régulièrement en boutique
           </h2>
           <div className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
