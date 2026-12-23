@@ -1,6 +1,6 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://boulangerie-patisserie-francois-bauzil.vercel.app";
+  "https://boulangerie-patisserie-francois-bau.vercel.app";
 
 export const BAKERY = {
   name: "Boulangerie Pâtisserie François Bauzil",
